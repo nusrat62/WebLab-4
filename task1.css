@@ -1,0 +1,44 @@
+@media screen and (max-width:600px) {
+    body{
+        background-color: skyblue; 
+    }
+    .nav{
+        flex-direction: column;
+        align-items: center;
+        
+    }
+  
+    .logo-img {
+
+    height: 50px;
+}
+    .l{
+        padding-bottom: 15px;
+    }
+    .ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.l{
+    list-style: none;
+}
+.nav {
+    background-color: rgb(196, 222, 255);
+    display: flex;
+    justify-content: space-between; 
+    padding: 30px;   
+}
+.ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+}
